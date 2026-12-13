@@ -1,15 +1,15 @@
 Election Incident Monitoring and Analysis Dashboard
-1. Project Overview
+##1. Project Overview
 This project focuses on analysing election incident reports using Microsoft Excel 2019.
 
 The purpose is to demonstrate how data analysis techniques can be used to monitor election incidents, assess data quality, track verification status, and generate meaningful insights.
-2. Project Objectives
+##2. Project Objectives
 - Analyse reported election incidents.
 - Identify incident patterns across different LGAs.
 - Monitor verified, pending, and rejected reports.
 - Assess the quality and accuracy of collected data.
 - Develop an interactive Excel dashboard.
-3. Dataset Description
+##3. Dataset Description
 The project uses a fictional dataset containing 200 election incident reports.
 
 The dataset includes information such as:
@@ -30,7 +30,7 @@ The dataset includes information such as:
 - PivotCharts
 - Slicers
 - Interactive dashboards
-5. Data Analysis Process
+##5. Data Analysis Process
 1. Dataset creation.
 2. Data cleaning and preparation.
 3. Data validation and quality assessment.
@@ -40,7 +40,7 @@ The dataset includes information such as:
 7. Findings and recommendations.
 6. Project Status
 Currently in progress.
-7. Expected Deliverables
+##7. Expected Deliverables
 - Raw dataset.
 - Cleaned dataset.
 - Data quality assessment.
